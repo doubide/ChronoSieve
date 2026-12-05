@@ -1,0 +1,2 @@
+f1,precision,recall,fpr,tp,fp,tn,fn,extract_ms,score_ms,m1_ms,m23_ms,cost_ms,key_retention,attr_recall_30,avg_flows_deep,val_f1,val_cost_ms,n_fast,k_keep,l_deep,num_features,config_desc
+0.9577464788732394,1.0,0.918918918918919,0.0,34,0,37,3,0.12775810810810811,0.9059297297297296,4.057493243291558,0.8902662162605289,5.981447297389924,0.6565217815217815,0.2502291252291252,6.0,1.0,5.92705131563984,4,6,128,9,"n=4, K=6, L=128, |F|=9"
